@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eduqon Consulting Services | IT Audit, GRC, AI Governance & SOC 2 Readiness</title>
+<meta name="description" content="Eduqon Consulting Services helps organisations become audit-ready: IT Audit & IT GRC, AI Governance, ITAC & BPC testing, and SOC 2 Type 2 readiness. Kolkata & Bengaluru.">
+<meta property="og:title" content="Eduqon Consulting Services">
+<meta property="og:description" content="IT Audit & GRC, AI Governance, ITAC & BPC, SOC 2 Type 2 readiness. Kolkata & Bengaluru.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F6E7CE;
+    --sand:#EED4A8;
+    --card:#FBF2E2;
+    --amber:#E0952A;
+    --amber-deep:#A9641A;
+    --ink:#2B1F14;
+    --brown:#5C4532;
+    --line:#DDBF8E;
+    --radius:14px;
+    --max:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+  section{padding:84px 0}
+  .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-deep);margin-bottom:12px}
+  .lead{font-size:1.08rem;color:var(--brown);max-width:640px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);transition:transform .15s ease,background .15s ease,color .15s ease;cursor:pointer;font-family:inherit;font-size:.96rem}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--ink);color:var(--cream)}
+  .btn-primary:hover{background:var(--amber-deep);border-color:var(--amber-deep)}
+  .btn-ghost{background:transparent;color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:var(--cream)}
+
+  /* Nav */
+  header{position:sticky;top:0;z-index:50;background:rgba(246,231,206,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .logo{width:44px;height:44px;border-radius:11px;background:var(--ink);color:var(--amber);display:grid;place-items:center;font-family:"Fraunces",serif;font-weight:700;font-size:.95rem;letter-spacing:.04em}
+  .brand-name{font-weight:700;line-height:1.15;font-size:.98rem}
+  .brand-name small{display:block;font-weight:500;font-size:.72rem;color:var(--brown);letter-spacing:.06em;text-transform:uppercase}
+  nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+  nav a{text-decoration:none;font-weight:500;font-size:.94rem}
+  nav a:hover{color:var(--amber-deep)}
+  .menu-btn{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
+
+  /* Hero */
+  .hero{padding:96px 0 88px;background:
+      radial-gradient(1000px 420px at 85% 10%, rgba(224,149,42,.35), transparent 60%),
+      radial-gradient(700px 380px at 0% 100%, rgba(238,212,168,.9), transparent 60%);}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
+  .hero h1{font-size:clamp(2.3rem,5vw,3.7rem);margin-bottom:20px}
+  .hero h1 em{font-style:italic;color:var(--amber-deep)}
+  .hero .lead{margin-bottom:32px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 20px 50px -25px rgba(91,60,20,.45)}
+  .hero-card h3{font-size:1.15rem;margin-bottom:16px}
+  .check{list-style:none;display:grid;gap:12px}
+  .check li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem}
+  .check li::before{content:"";flex:0 0 20px;height:20px;margin-top:3px;border-radius:50%;background:var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%232B1F14' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+
+  /* Stats */
+  .stats{background:var(--ink);color:var(--cream);padding:38px 0}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+  .stat b{display:block;font-family:"Fraunces",serif;font-size:2rem;color:var(--amber)}
+  .stat span{font-size:.88rem;opacity:.85}
+
+  /* Services */
+  .section-head{margin-bottom:44px}
+  .section-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-bottom:12px}
+  .services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .service{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;position:relative;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}
+  .service:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(91,60,20,.5)}
+  .service::before{content:"";position:absolute;left:0;top:0;height:5px;width:100%;background:linear-gradient(90deg,var(--amber),var(--amber-deep))}
+  .service .num{font-family:"Fraunces",serif;font-size:.9rem;color:var(--amber-deep);font-weight:600}
+  .service h3{font-size:1.45rem;margin:6px 0 10px}
+  .service p{color:var(--brown);margin-bottom:16px;font-size:.96rem}
+  .service ul{list-style:none;display:grid;gap:8px}
+  .service li{font-size:.92rem;padding-left:18px;position:relative}
+  .service li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--amber)}
+  .note{margin-top:16px;font-size:.82rem;color:var(--brown);border-top:1px dashed var(--line);padding-top:12px}
+
+  /* Frameworks */
+  .frameworks{background:var(--sand);padding:56px 0}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .chip{background:var(--card);border:1px solid var(--line);padding:9px 16px;border-radius:999px;font-weight:600;font-size:.9rem}
+  .frameworks .eyebrow{text-align:center}
+
+  /* Approach */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+  .step{padding:24px;border-left:3px solid var(--amber);background:linear-gradient(180deg,rgba(251,242,226,.9),rgba(251,242,226,.4));border-radius:0 var(--radius) var(--radius) 0}
+  .step::before{counter-increment:step;content:"0" counter(step);font-family:"Fraunces",serif;font-size:1.8rem;color:var(--amber-deep);font-weight:700;display:block;margin-bottom:6px}
+  .step h3{font-size:1.15rem;margin-bottom:6px}
+  .step p{font-size:.92rem;color:var(--brown)}
+
+  /* About */
+  .about{background:var(--sand)}
+  .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:52px;align-items:center}
+  .founder-card{background:var(--ink);color:var(--cream);border-radius:20px;padding:34px;position:relative}
+  .avatar{width:88px;height:88px;border-radius:50%;background:var(--amber);color:var(--ink);display:grid;place-items:center;font-family:"Fraunces",serif;font-size:2rem;font-weight:700;margin-bottom:18px}
+  .founder-card h3{font-size:1.5rem}
+  .founder-card .role{color:var(--amber);font-weight:600;font-size:.92rem;margin-bottom:16px}
+  .badges{display:flex;gap:8px;flex-wrap:wrap}
+  .badge{border:1px solid rgba(246,231,206,.35);padding:5px 12px;border-radius:999px;font-size:.8rem}
+  .about h2{font-size:clamp(1.8rem,3.4vw,2.4rem);margin-bottom:16px}
+  .about p{color:var(--brown);margin-bottom:14px}
+  .callout{background:var(--card);border-left:4px solid var(--amber);padding:18px 20px;border-radius:0 12px 12px 0;color:var(--ink)!important;font-weight:500}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .contact-list{display:grid;gap:14px}
+  .contact-item{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;text-decoration:none;transition:border-color .15s ease}
+  a.contact-item:hover{border-color:var(--amber-deep)}
+  .ci-icon{flex:0 0 44px;height:44px;border-radius:10px;background:var(--amber);display:grid;place-items:center}
+  .ci-icon svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .contact-item small{display:block;color:var(--brown);font-size:.8rem}
+  .contact-item strong{font-size:1rem}
+  form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:grid;gap:14px}
+  form h3{font-size:1.3rem}
+  label{font-size:.85rem;font-weight:600;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--cream);color:var(--ink)}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--amber);border-color:transparent}
+  textarea{min-height:110px;resize:vertical}
+  .form-note{font-size:.8rem;color:var(--brown)}
+
+  footer{background:var(--ink);color:var(--cream);padding:34px 0;font-size:.88rem}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  footer a{color:var(--amber);text-decoration:none}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:900px){
+    .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+    .services-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .stats-grid{grid-template-columns:1fr 1fr}
+    nav ul{display:none;position:absolute;top:70px;left:0;right:0;background:var(--cream);flex-direction:column;padding:18px 22px 24px;gap:16px;border-bottom:1px solid var(--line);align-items:flex-start}
+    nav ul.open{display:flex}
+    .menu-btn{display:block}
+    section{padding:64px 0}
+  }
+  @media (max-width:520px){.steps{grid-template-columns:1fr}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Eduqon Consulting Services home">
+      <span class="logo">ECS</span>
+      <span class="brand-name">Eduqon<small>Consulting Services</small></span>
+    </a>
+    <nav>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="btn btn-primary" style="padding:9px 18px">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">IT Audit · GRC · AI Governance · SOC 2</p>
+        <h1>Make your organisation <em>audit-ready</em>, and keep it that way.</h1>
+        <p class="lead">Eduqon Consulting Services helps CISOs, CIOs and CTOs strengthen IT controls, meet SOX, ISO 27001, HIPAA and SOC 2 requirements, and govern AI responsibly, led by a CISA-certified practitioner with 14+ years in IT audit and cybersecurity.</p>
+        <div class="cta-row">
+          <a href="#contact" class="btn btn-primary">Book a free consultation →</a>
+          <a href="#services" class="btn btn-ghost">Explore services</a>
+        </div>
+      </div>
+      <div class="hero-card reveal">
+        <h3>What you get with us</h3>
+        <ul class="check">
+          <li>Clear gap assessments against the frameworks you're measured on</li>
+          <li>Practical controls that fit how your teams actually work</li>
+          <li>Audit-ready evidence, policies and documentation</li>
+          <li>Hands-on support through your external audit</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>14+</b><span>Years of experience</span></div>
+      <div class="stat"><b>CISA</b><span>Certified leadership</span></div>
+      <div class="stat"><b>4</b><span>Specialist practices</span></div>
+      <div class="stat"><b>2</b><span>Cities: Kolkata &amp; Bengaluru</span></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">What we do</p>
+        <h2>Four practices, one goal: assurance you can prove.</h2>
+        <p class="lead">From IT general controls to AI risk, we help you design the right controls, test them properly and stand confidently in front of auditors and customers.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service reveal" id="it-audit">
+          <span class="num">01</span>
+          <h3>IT Audit &amp; IT GRC</h3>
+          <p>Independent assessment of your IT environment and a governance, risk and compliance programme that holds up under scrutiny.</p>
+          <ul>
+            <li>IT General Controls (ITGC) audits</li>
+            <li>ISO 27001 readiness &amp; internal audits</li>
+            <li>IT risk assessments &amp; risk registers</li>
+            <li>Policies, procedures &amp; control frameworks</li>
+            <li>SAP security &amp; access reviews</li>
+          </ul>
+        </article>
+        <article class="service reveal" id="ai-governance">
+          <span class="num">02</span>
+          <h3>AI Governance</h3>
+          <p>Adopt AI with confidence. We help you set guardrails, manage AI risk and align with emerging standards and regulations.</p>
+          <ul>
+            <li>AI risk &amp; impact assessments</li>
+            <li>ISO/IEC 42001 (AI management system) readiness</li>
+            <li>NIST AI RMF alignment</li>
+            <li>Responsible AI policies &amp; AI use inventories</li>
+            <li>Third-party AI vendor reviews</li>
+          </ul>
+        </article>
+        <article class="service reveal" id="itac-bpc">
+          <span class="num">03</span>
+          <h3>ITAC &amp; BPC</h3>
+          <p>Testing of IT application controls and business process controls that support reliable financial reporting.</p>
+          <ul>
+            <li>SOX / ICFR &amp; IFC control testing</li>
+            <li>Risk &amp; control matrices (RCMs)</li>
+            <li>Process walkthroughs &amp; narratives</li>
+            <li>Test of design &amp; operating effectiveness</li>
+            <li>Automated control &amp; report (IPE) validation</li>
+          </ul>
+        </article>
+        <article class="service reveal" id="soc2">
+          <span class="num">04</span>
+          <h3>SOC 2 Type 2 Readiness</h3>
+          <p>Get ready for your SOC 2 Type 2 audit, from scoping to the end of your observation period, without the scramble.</p>
+          <ul>
+            <li>Scoping against the Trust Services Criteria</li>
+            <li>Gap assessment &amp; remediation roadmap</li>
+            <li>Control design, policies &amp; evidence packs</li>
+            <li>Readiness testing before the audit window</li>
+            <li>Coordination with your audit firm</li>
+          </ul>
+          <p class="note">We prepare you for the audit. The SOC 2 report itself is issued by an independent licensed CPA firm.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="frameworks">
+    <div class="wrap reveal">
+      <p class="eyebrow">Frameworks we work with</p>
+      <div class="chips">
+        <span class="chip">SOX</span>
+        <span class="chip">ISO 27001</span>
+        <span class="chip">SOC 2</span>
+        <span class="chip">HIPAA</span>
+        <span class="chip">ISO/IEC 42001</span>
+        <span class="chip">NIST AI RMF</span>
+        <span class="chip">ITGC</span>
+        <span class="chip">COBIT</span>
+        <span class="chip">SAP Security</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="approach">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">How we work</p>
+        <h2>A clear path from gaps to green.</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><h3>Assess</h3><p>Understand your environment, scope and obligations, and find the gaps that matter most.</p></div>
+        <div class="step reveal"><h3>Design</h3><p>Build a prioritised roadmap and controls that are proportionate to your risk.</p></div>
+        <div class="step reveal"><h3>Implement</h3><p>Work alongside your teams on policies, processes, tooling and evidence.</p></div>
+        <div class="step reveal"><h3>Validate</h3><p>Test controls before the auditor does, then support you through the audit.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <div class="founder-card reveal">
+        <div class="avatar">AM</div>
+        <h3>Arijit Mitter</h3>
+        <p class="role">Founder, Eduqon Consulting Services</p>
+        <div class="badges">
+          <span class="badge">CISA</span>
+          <span class="badge">14+ yrs experience</span>
+          <span class="badge">IT GRC</span>
+          <span class="badge">SAP Security</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">About us</p>
+        <h2>Practitioner-led, not slide-deck-led.</h2>
+        <p>Arijit is a cybersecurity and IT audit professional with 14 years of experience implementing, managing and auditing IT risk frameworks, assessing IT risks, implementing security controls, performing compliance audits, and providing IT GRC and SAP security services.</p>
+        <p>Eduqon brings that hands-on experience to growing companies and enterprises that need compliance done properly, without unnecessary overhead.</p>
+        <p class="callout">If you are a CISO, CIO or CTO looking to achieve SOX, ISO 27001 or HIPAA compliance by strengthening IT security controls and making your organisation audit-ready, let's talk.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's talk about your next audit.</h2>
+        <p class="lead">Tell us where you are today and what you need to achieve. We'll come back with a practical next step.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-list reveal">
+          <a class="contact-item" href="tel:+919686577754">
+            <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <span><small>Call</small><strong>+91 96865 77754</strong></span>
+          </a>
+          <a class="contact-item" href="https://wa.me/919686577754" target="_blank" rel="noopener">
+            <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
+            <span><small>WhatsApp</small><strong>Chat with us</strong></span>
+          </a>
+          <a class="contact-item" href="https://share.google/NIKyhxhDcM8FZJBRF" target="_blank" rel="noopener">
+            <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+            <span><small>LinkedIn</small><strong>Arijit Mitter</strong></span>
+          </a>
+          <div class="contact-item">
+            <span class="ci-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span><small>Locations</small><strong>Kolkata · Bengaluru</strong></span>
+          </div>
+        </div>
+        <form id="enquiry" class="reveal">
+          <h3>Send an enquiry</h3>
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Company<input name="company" autocomplete="organization"></label>
+          <label>Service you're interested in
+            <select name="service">
+              <option>IT Audit &amp; IT GRC</option>
+              <option>AI Governance</option>
+              <option>ITAC &amp; BPC</option>
+              <option>SOC 2 Type 2 Readiness</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" placeholder="Tell us briefly what you need"></textarea></label>
+          <button type="submit" class="btn btn-primary">Send via WhatsApp →</button>
+          <p class="form-note">This opens WhatsApp with your message filled in, ready to send.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="yr">2026</span> Eduqon Consulting Services. All rights reserved.</span>
+    <span>Kolkata · Bengaluru · <a href="#top">Back to top ↑</a></span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const btn = document.querySelector('.menu-btn'), list = document.querySelector('nav ul');
+  btn.addEventListener('click', () => {
+    const open = list.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+  list.querySelectorAll('a').forEach(a => a.addEventListener('click', () => list.classList.remove('open')));
+
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  document.getElementById('enquiry').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const text = `Hello Eduqon,\n\nName: ${f.get('name')}\nCompany: ${f.get('company') || '-'}\nService: ${f.get('service')}\n\n${f.get('message') || ''}`;
+    window.open('https://wa.me/919686577754?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
+</script>
+</body>
+</html>
